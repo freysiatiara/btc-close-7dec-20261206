@@ -1,6 +1,6 @@
-# Bitcoin Closing Price on 7 December
+# btc-close-7dec-20261206
 
-One exact Bitcoin price call for the Binance BTC/USDT daily close on 7 December 2026, plus one sentence of concrete reasoning naming the level behind that number.
+Bitcoin Closing Price on 7 December — one exact price call plus one sentence of concrete reasoning.
 
 Bounty: https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2
 

@@ -114,5 +114,5 @@ advantage). R1 reveal after 2026-12-06T08:59:34Z decides the real score.
 - [x] LICENSE MIT (SPDX)
 - [x] GitHub About: homepage + makefun topic (set before submit)
 - [x] Repo created after opensAt (2026-12-05T20:19:21Z)
-- [ ] Preflight result: (filled by builder run)
-- [ ] Quota status: (filled by builder run)
+- [x] Preflight result: PASS 5/5 (FEE free, OPEN accepting, README template incl. 3 badges, SIZE 13605 B, ABOUT homepage + makefun topic) — after fixing README title line to repo name; first run was 4/5 with README title mismatch, fixed and re-passed
+- [x] Quota status: `node cli/makefun.mjs status` ran clean as @freysiatiara; output lists 32 open competitions not yet entered (incl. this slug) and the account feed; no quota exhaustion shown, but per standing rule a green status is optimistic, never a guarantee — parent to confirm at submit time
